@@ -19,7 +19,7 @@ The program turns on the specific LED when toggling HIGH and switches off when t
 ##### 5) Circuit Diagram: 
 ![](https://github.com/oalhaiki/IOT-Robotics/blob/master/ICP%201/circuit.jpg)
 
-###### 6)Project Video: 
+###### 6) Project Video: 
 [ICP1 in Action]( https://vimeo.com/355772347)
 
 ####### 7) Conclusion: 
