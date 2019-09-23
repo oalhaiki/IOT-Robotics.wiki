@@ -21,8 +21,9 @@ The program turns on the specific LED when toggling HIGH and switches off when t
 
 ###### 6) Project Video: 
 [ICP1 in Action]( https://vimeo.com/355772347)
+ 
+7) Conclusion: 
 
-####### 7) Conclusion: 
 This ICP was the first of the semester and it illustrated the basics of IoT with a simple project that required a basic connection to a breadboard alongside a small Arduino program to have them communicate and work with one another. 
 We were able to gain an understanding of logic boards and Arduino in making simple projects and that will further advance in the upcoming ICP's and projects that dig deeper into IoT's.
 
