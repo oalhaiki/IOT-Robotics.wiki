@@ -27,5 +27,8 @@ User input for movement
 ## Evaluation & Discussion:
 ICP was rather straight forward. Some things that helped with the car was having another group's built already for reference when building ours, as well as following a tutorial on getting the motor connections wired properly and how basic movement works. Other tutorials helped with getting the sonar connected, and referencing previous ICPs helped with the Bluetooth and app inventor.
 
+## Video: 
+[Demo](https://www.youtube.com/watch?v=aCr7s3Q86yA&feature=youtu.be)
+
 ## Conclusion:
 Created make a basic Arduino-based user-controlled car, that can automatically move back if it detects a nearby object in front of it.
