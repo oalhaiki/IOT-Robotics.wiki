@@ -17,16 +17,16 @@ Set up raspberry pi to use camera and detect audio
 
 downloaded pip, virtualenv, and tensorflow onto python
 
-![](MOD2-ICP1/Documentation/show_version.png)
+![](https://github.com/oalhaiki/IOT-Robotics/blob/master/MOD2-ICP1/Documentation/show_version.png)
 
 Created TensorFlow Model & Started working on the App:
 
-![](MOD2-ICP1/Documentation/tensorflow_android.png)
+![](https://github.com/oalhaiki/IOT-Robotics/blob/master/MOD2-ICP1/Documentation/tensorflow_android.png)
 
 Object Identification: 
 
-![](MOD2-ICP1/Documentation/lamp.png)
-![](MOD2-ICP1/Documentation/pillbottle.png)
+![](https://github.com/oalhaiki/IOT-Robotics/blob/master/MOD2-ICP1/Documentation/lamp.png)
+
 ![](https://github.com/oalhaiki/IOT-Robotics/blob/master/MOD2-ICP1/Documentation/pillbottle.png)
 
 ## Evaluation & Discussion:
