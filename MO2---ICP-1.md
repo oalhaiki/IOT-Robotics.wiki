@@ -27,6 +27,7 @@ Object Identification:
 
 ![](MOD2-ICP1/Documentation/lamp.png)
 ![](MOD2-ICP1/Documentation/pillbottle.png)
+![](https://github.com/oalhaiki/IOT-Robotics/blob/master/MOD2-ICP1/Documentation/pillbottle.png)
 
 ## Evaluation & Discussion:
 
